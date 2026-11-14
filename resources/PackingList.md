@@ -17,7 +17,6 @@
 - [ ] 2 x Green 10cm
 - [ ] 2 x White 10cm
 - [ ] 1 x Yellow 10cm
-- [ ] 1 x 3-way power connector
 - [ ] 1 x 9V battery connector
 - [ ] 2 15cm red
 - [ ] 2 15cm black
@@ -44,6 +43,7 @@
 ## Small Parts Cup
 - [ ] 2 RGB LEDs
 - [ ] 1 IR Receiver
+- [ ] 1 x 3-way power connector
 - [ ] 4 Plate plugs (3D printed parts)
 - [ ] 1 Power switch
 - [ ] 1 Printed Power Switch Extender
